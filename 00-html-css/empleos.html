@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>DevJobs - Empleos</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Listado de empleos y filtros para encontrar el trabajo de tus sueños" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="empleos.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+        <span>DevJobs</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="https://midu.dev" target="_blank">Inicio</a>
+        <a href="">Empleos</a>
+        <a href="">Empresas</a>
+        <a href="">Salarios</a>
+        <!-- <a href="">Iniciar sesi[on</a> -->
+      </nav>
+
+      <div class="auth-buttons">
+        <button type="button" class="btn btn-primary">Subir CV</button>
+        <img src="user-icon.jpg" alt="Avatar de usuario" class="user-icon" />
+      </div>
+    </header>
+
+    <!-- PRINCIPAL -->
+    <main>
+         <h1>Encuentra tu proximo trabajo</h1>
+        <p>Explora miles de oportunidades en el sector tecnológico.</p>
+        <form action="">
+            <!-- Icono de lupa de Font Awesome -->
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input required type="search" id="search-input" aria-label="Buscar empleos" placeholder="Buscar trabajos, empresas o habilidades"/>
+            <button type="submit">Buscar</button>
+        </form>
+        <!-- Seccion filtros -->
+        <section class="filter-bar">
+            <!--Filtro> tecnologia-->
+            <select class="filter-select" name="tecnologia">
+            <option value="" disabled selected hidden>Tecnología</option>
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python</option>
+            <option value="java">Java</option>
+            <option value="csharp">C#</option>
+            <option value="php">PHP</option>
+            </select>
+            <!-- Filtro: Ubicación -->
+            <select class="filter-select" name="ubicacion">
+            <option value="" disabled selected hidden>Ubicación</option>
+            <option value="norte">Norte de Quito</option>
+            <option value="sur">Sur de Quito</option>
+            <option value="centro">Centro de Quito</option>
+            <option value="valle-los-chillos">Valle de los Chillos</option>
+            <option value="valle-cumbaya">Cumbayá / Tumbaco</option>
+            <option value="fuera-quito">Fuera de Quito</option>
+            </select>
+
+            <!-- Filtro: Tipo de contrato -->
+            <select class="filter-select" name="contrato">
+            <option value="" disabled selected hidden>Tipo de contrato</option>
+            <option value="tiempo-completo">Tiempo completo</option>
+            <option value="medio-tiempo">Medio tiempo</option>
+            <option value="freelance">Freelance / Servicios profesionales</option>
+            <option value="prácticas">Prácticas / Pasantías</option>
+            </select>
+
+            <!-- Filtro: Nivel de experiencia -->
+            <select class="filter-select" name="experiencia">
+            <option value="" disabled selected hidden>Nivel de experiencia</option>
+            <option value="trainee">Trainee / Sin experiencia</option>
+            <option value="junior">Junior (1 - 2 años)</option>
+            <option value="semi-senior">Semi-Senior (2 - 4 años)</option>
+            <option value="senior">Senior (5+ años)</option>
+            </select>
+        </section>
+        <!--Resultados de búsqueda-->
+        <section class="job-results">
+            <h2>Resultados de búsqueda</h2>
+            <div class="job-listings">
+                <!-- Aquí se generarán las ofertas de trabajo dinámicamente -->
+                <article class="job-card">
+                <header>
+                    <h3>Ingeniero de Software</h3>
+                    <p>Tech Solutions Inc. | Remoto</p>
+                </header>
+                
+                <p>
+                    Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.
+                </p>
+
+                <button type="button">Aplicar</button>
+                </article>
+
+                <article class="job-card">
+                <header>
+                    <h3>Analista de Datos</h3>
+                    <p>Data Driven CO. | Presencial</p>
+                </header>
+                
+                <p>
+                    Estamos en busca de un analista de datos con experiencia en SQL, Python y herramientas de visualización como Tableau o Power BI. Se valorará la capacidad de interpretar grandes volúmenes de datos y generar insights accionables.
+                </p>
+                <button type="button">Aplicar</button>
+                </article>
+                <article class="job-card">
+                <header>
+                    <h3>Desarrollador de Aplicaciones Móviles</h3>
+                    <p>Tech Solutions Inc. | Remoto</p>
+                </header>
+                
+                <p>
+                    Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.
+                </p>
+
+                <button type="button">Aplicar</button>
+                </article>
+                <article class="job-card">
+                <header>
+                    <h3>Ingeniero de DevOps</h3>
+                    <p>Cloud Services SA. | Remoto</p>
+                </header>
+                
+                <p>
+                    Estamos buscando un ingeniero de DevOps con experiencia en AWS, Docker y Kubernetes. El candidato ideal debe tener habilidades en automatización de procesos y gestión de infraestructura en la nube.
+                </p>
+
+                <button type="button">Aplicar</button>
+                </article>
+            </div>
+            <nav class="pagination">
+                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 6l-6 6l6 6" /></svg></a>
+                <a class="is-active" href="#">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">4</a>
+                <a href="#">5</a>
+                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 6l6 6l-6 6" /></svg></a>
+              </ul>
+            </nav>
+            </section>
+    </main>
+
+    
+     <!-- PIE DE PÁGINA -->
+    <footer style="padding-bottom: 200px;">
+      <small>&copy; 2026 DevJobs. Todos los derechos reservados.</small>
+    </footer>
+  </body>
+</html>

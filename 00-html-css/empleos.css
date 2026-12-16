@@ -1,0 +1,227 @@
+/* ==========================================
+   BLOQUE 1: HEADER - IMAGEN DE PERFIL
+   ========================================== */
+
+/* Solución para la foto de usuario */
+.user-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+/* ==========================================
+   BLOQUE 2: MAIN Y BARRA DE BÚSQUEDA
+   ========================================== */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem; /* Corregido: uso de punto decimal */
+}
+
+main > h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+main > p {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+/* Estilo completo para el formulario de búsqueda */
+main form {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem 0.4rem 1rem;
+  margin: 0 auto 2.5rem auto;
+  transition: border-color 0.2s ease;
+}
+
+main form:focus-within {
+  border-color: #1f6beb;
+}
+
+/* Icono de lupa */
+main form .search-icon {
+  color: var(--text-muted);
+  margin-right: 0.75rem;
+  font-size: 1rem;
+}
+
+/* Campo de texto */
+main form input[type="search"] {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  padding: 0.4rem 0;
+}
+
+main form input[type="search"]::placeholder {
+  color: var(--text-muted);
+}
+
+/* Botón 'Buscar' dentro del formulario */
+main form button[type="submit"] {
+  background-color: #1f6beb;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+main form button[type="submit"]:hover {
+  background-color: #388bfd;
+}
+
+/* ==========================================
+   BLOQUE 3: BARRA DE FILTROS
+   ========================================== */
+.filter-bar {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.filter-select {
+  background-color: var(--primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.filter-select:hover {
+  background-color: #30363d;
+  border-color: var(--text-muted);
+}
+
+.filter-select option {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+}
+
+/* ==========================================
+   BLOQUE 4: RESULTADOS Y TARJETAS
+   ========================================== */
+.job-results h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.job-listings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.job-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  transition: border-color 0.2s ease;
+}
+
+.job-card:hover {
+  border-color: var(--primary-light, var(--text-muted));
+}
+
+.job-card header {
+  grid-column: 1 / 2;
+}
+
+.job-card header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.job-card header p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.job-card > p {
+  grid-column: 1 / 2;
+  font-size: 0.925rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.job-card button {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+  align-self: center;
+  background-color: #1f6beb;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.job-card button:hover {
+  background-color: #388bfd;
+}
+
+/* ==========================================
+   BLOQUE 5: PAGINACIÓN
+   ========================================== */
+
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-block: 2rem;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.375rem;    background-color: var(--card-bg);
+    color: var(--text-muted);
+    transition: all .3s;
+    text-decoration: none;
+    
+    &:hover {
+      background-color: white;
+    }
+
+    &.is-active {
+      background-color: var(--primary-light);
+      color: white;
+      pointer-events: none;
+    }
+  }
+}
